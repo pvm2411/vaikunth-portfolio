@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | PVM</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; background: linear-gradient(135deg, #0b132b, #0f172a); color: white; min-height: 100vh; }
+        .container { max-width: 950px; }
+        .navbar { background: #0b132b; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(16px); border-radius: 20px; border: 1px solid rgba(255, 255, 255, 0.08); padding: 35px; margin-bottom: 30px; }
+        .highlight { color: #00f5c4; font-weight: 700; }
+        .section-title { font-size: 20px; font-weight: 800; border-bottom: 2px solid #00f5c4; display: inline-block; margin-bottom: 25px; padding-bottom: 5px; text-transform: uppercase; letter-spacing: 1px; }
+        .resume-item { margin-bottom: 20px; }
+        .resume-item h5 { font-weight: 700; margin-bottom: 3px; color: #fff; font-size: 16px; }
+        .resume-date { font-size: 13px; color: #00f5c4; font-weight: 600; margin-bottom: 5px; display: block; }
+        .skill-badge { background: rgba(0, 245, 196, 0.1); border: 1px solid rgba(0, 245, 196, 0.3); color: #00f5c4; padding: 6px 14px; border-radius: 20px; display: inline-block; margin: 4px; font-size: 12px; font-weight: 600; }
+        .blog-link { color: #00f5c4; text-decoration: none; font-weight: 600; font-size: 13px; display: block; margin-top: 2px; transition: 0.3s; }
+        .blog-link:hover { color: #fff; text-decoration: underline; }
+        .btn-download { background: #00f5c4; border: none; padding: 12px 30px; border-radius: 30px; font-weight: 700; color: #0b132b; text-decoration: none; transition: 0.3s; }
+        footer { padding: 30px; text-align: center; color: #8892b0; }
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="../index.html">PVM</a>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto gap-3">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="../about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="../projects.html">Projects</a></li>
+                <li class="nav-item active"><a class="nav-link active" href="../resume.html">Resume</a></li>
+                <li class="nav-item"><a class="nav-link" href="../contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="py-5">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-5 flex-wrap gap-3">
+            <div>
+                <h1 style="font-weight: 800; font-size: 34px;">Technical <span class="highlight">Resume</span></h1>
+                <p class="text-muted">Computer Engineer | Full-Stack Dev | Hardware Specialist</p>
+            </div>
+            <a href="https://drive.google.com/file/d/1DsMFqCqTEUKj60ORQish7Rd4ooO6G4sY/view?usp=drive_link" class="btn-download shadow">Download PDF</a>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-7">
+                <div class="glass shadow-sm">
+                    <h3 class="section-title">Experience</h3>
+                    <div class="resume-item">
+                        <span class="resume-date">Internship (45 Days)</span>
+                        <h5>Full-Stack Developer Intern</h5>
+                        <p class="highlight mb-1">Akash Technolabs, Ahmedabad</p>
+                        <p class="text-muted small">Hands-on with React and Node.js for live project deployment.</p>
+                    </div>
+                    <div class="resume-item">
+                        <span class="resume-date">Internship (15 Days)</span>
+                        <h5>Web Development Intern</h5>
+                        <p class="highlight mb-1">Oneway Akshar Technology</p>
+                        <p class="text-muted small">Frontend UI development and component styling.</p>
+                    </div>
+                </div>
+
+                <div class="glass shadow-sm">
+                    <h3 class="section-title">Education</h3>
+                    <div class="resume-item">
+                        <span class="resume-date">Ongoing (4th/5th Semester)</span>
+                        <h5>Diploma in Computer Engineering</h5>
+                        <p class="highlight">Asian Institute of Technology, Vadali</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="glass shadow-sm">
+                    <h3 class="section-title">Technical Expertise</h3>
+                    <div class="mb-4">
+                        <p class="small fw-bold mb-2">Hardware & OS</p>
+                        <span class="skill-badge">Hardware Repairing</span>
+                        <span class="skill-badge">Software Installation</span>
+                        <span class="skill-badge">SSD/RAM Upgrades</span>
+                        <span class="skill-badge">OS Troubleshooting</span>
+                    </div>
+                    <div class="mb-4">
+                        <p class="small fw-bold mb-2">Development</p>
+                        <span class="skill-badge">React.js</span>
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">MongoDB</span>
+                        <span class="skill-badge">Python</span>
+                    </div>
+                </div>
+
+                <div class="glass shadow-sm">
+                    <h3 class="section-title">Blogging & Content</h3>
+                    <div class="resume-item mb-3">
+                        <h5>Diploma PC Skill</h5>
+                        <a href="https://diplomapcskill.blogspot.com" target="_blank" class="blog-link">diplomapcskill.blogspot.com</a>
+                    </div>
+                    <div class="resume-item mb-3">
+                        <h5>Personal Tech Blog</h5>
+                        <a href="https://vaikunth2411.blogspot.com/" target="_blank" class="blog-link">vaikunth2411.blogspot.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+   copyright &copy; 2024 Vaikunth Prajapati. All rights reserved.
+</footer>
+
+</body>
+</html>

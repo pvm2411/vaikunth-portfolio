@@ -1,0 +1,168 @@
+/* ================= GLOBAL ================= */
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#0b132b,#0f172a);
+    color:#fff;
+}
+
+.section{
+    padding:80px 0;
+}
+
+.section-title span{
+    color:#00f5c4;
+}
+
+/* ================= NAVBAR ================= */
+.navbar{
+    background:#0b132b;
+}
+
+.navbar-brand{
+    color:#00f5c4 !important;
+    font-weight:600;
+}
+
+.nav-link{
+    color:#ddd !important;
+    margin-left:20px;
+}
+
+.nav-link:hover{
+    color:#00f5c4 !important;
+}
+
+/* ================= HERO ================= */
+.hero{
+    padding:120px 0 80px;
+}
+
+.hero span{
+    color:#00f5c4;
+}
+
+/* ================= BUTTON ================= */
+.btn-custom{
+    background:#00f5c4;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-custom:hover{
+    background:#00c9a7;
+}
+
+/* ================= GLASS EFFECT (MAIN MAGIC) ================= */
+.glass{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 18px;
+
+    box-shadow: 0 25px 50px rgba(0,0,0,0.35);
+}
+
+/* ================= PROFILE ================= */
+.profile-img{
+    width:250px;
+    height:250px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #00f5c4;
+    box-shadow:0 0 40px rgba(0,245,196,0.3);
+}
+
+/* ================= GLASS CARD ================= */
+.glass-card{
+    padding:25px;
+    transition:0.4s;
+}
+
+.glass-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 35px 80px rgba(0,0,0,0.55);
+}
+
+/* ================= PROJECT CARD ================= */
+.project-card{
+    display:flex;
+    flex-direction:column;
+    height:100%;
+}
+
+/* STATUS BAR */
+.status{
+    width:100%;
+    text-align:center;
+    padding:10px;
+    border-radius:16px 16px 0 0;
+    font-size:13px;
+    font-weight:600;
+}
+
+.status.completed{
+    background: rgba(34,197,94,0.25);
+    color:#22c55e;
+}
+
+.status.progress{
+    background: rgba(250,204,21,0.25);
+    color:#facc15;
+}
+
+/* SKILLS TAG */
+.skills span{
+    display:inline-block;
+    padding:6px 12px;
+    margin:4px;
+    border-radius:18px;
+    font-size:12px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+/* ================= TECH BOX ================= */
+.tech-box{
+    padding:15px;
+    transition:0.3s;
+}
+
+.tech-box:hover{
+    transform:translateY(-5px);
+}
+
+/* ================= FORM (GLASS) ================= */
+.form-control{
+    background: rgba(255,255,255,0.08);
+    border:1px solid rgba(0,245,196,0.35);
+    color:#fff;
+
+    backdrop-filter: blur(12px);
+    border-radius:14px;
+}
+
+.form-control:focus{
+    border-color:#00f5c4;
+    background: rgba(255,255,255,0.12);
+    box-shadow:none;
+}
+
+/* ================= FOOTER ================= */
+footer{
+    background:#0b132b;
+    padding:20px;
+    text-align:center;
+    color:#aaa;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+    .profile-img{
+        margin-top:30px;
+    }
+}
